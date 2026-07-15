@@ -1,0 +1,20 @@
+# Excluir la carpeta local de Terraform (donde se descargan los providers)
+**/.terraform/*
+
+# Excluir los archivos de estado (NUNCA deben ir a Git)
+*.tfstate
+*.tfstate.*
+
+# Excluir archivos de logs de errores
+crash.log
+crash.*.log
+
+# Excluir archivos de variables que puedan contener contraseñas
+*.tfvars
+*.tfvars.json
+
+# Excluir archivos de anulación
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
